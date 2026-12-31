@@ -7,7 +7,7 @@ Make a section of the MM127 room light up when someone enters. A ZED camera driv
 ## First run
 
 1. Use a lab workstation with a compatible ZED camera, GPU and ZED SDK. Install Git so Unity can restore the Stereolabs dependency in [Packages/manifest.json](Packages/manifest.json). The [included samples](Assets/Samples/ZED%20SDK/5.5.0/) are from version 5.5.0.
-2. Add the repository root to Unity Hub with Unity **6000.6.4f1**. Let package import finish and open [BodyTrackingMulti Spatial Experience Lab](Assets/Scenes/BodyTrackingMulti%20Spatial%20Experience%20Lab.unity).
+2. Add the repository root to Unity Hub with Unity **6000.7.1f1**. Let package import finish and open [BodyTrackingMulti Spatial Experience Lab](Assets/Scenes/BodyTrackingMulti%20Spatial%20Experience%20Lab.unity).
 3. Connect the camera, close other viewers using it and press Play. The [ZED prefab](Assets/Prefabs/ZED.prefab) requests automatic body tracking and uses the [Player avatar](Assets/Prefabs/Player.prefab).
 4. Walk into a zone. Select **Zones** and watch the corresponding **Num Players** field. With two people inside, expect a count of two. When one leaves the zone should remain bright until the second leaves.
 
